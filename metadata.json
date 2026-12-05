@@ -1,0 +1,6 @@
+{
+  "name": "Basa V11",
+  "description": "BASA Audio Visual V11 Ultra: Live 24/7 Dominican radio streaming, Crew 4 AI production studio, catalog ranking, and automated 5-minute monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
