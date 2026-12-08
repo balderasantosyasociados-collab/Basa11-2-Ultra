@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: SITA_BLOCKCHAIN_BSA
+    name: Basa11-2-Ultra
     env: python
     plan: free
     buildCommand: pip install --upgrade pip && pip install -r requirements.txt
